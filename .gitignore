@@ -1,0 +1,11 @@
+# Magazine PDFs are copyrighted: keep them local, never commit them
+pdfs/
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local env files
+.env
