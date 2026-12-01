@@ -244,7 +244,7 @@ ICON_RULES = [("pumpkin", "\U0001F383"), ("halloween", "\U0001F383"), ("muertos"
 
 def pdf_sections(year, month, articles):
     """If pdfs/YYYY-MM.pdf exists, turn each magazine article into a site tab using its page range.
-    The AI only reorganizes the article's own text into JSON; it is told not to add facts."""
+    The AI summarizes the article in its own words as JSON; it is told not to add facts."""
     path = pathlib.Path("pdfs") / f"{year}-{month:02d}.pdf"
     if not path.exists():
         print(f"No {path}; skipping article tabs.", file=sys.stderr)
@@ -268,7 +268,9 @@ def pdf_sections(year, month, articles):
         reply = summarize(
             f"Magazine article '{title}' ({a.get('blurb', '')}). Turn its text into JSON only: "
             '{"intro":"1-2 sentences","items":[{"name":"","meta":"dates/price/FREE","desc":"","url":"","loc":""}],'
-            '"tips":["short tips"]}. Use ONLY facts in the text. Ignore ads, page headers and unrelated listings. '
+            '"tips":["short tips"]}. Use ONLY facts in the text. Write intro, desc and tips in your own words: '
+            "keep each desc to one short sentence and never copy sentences from the article. "
+            "Ignore ads, page headers and unrelated listings. "
             "Use empty strings for missing fields. Set url only if a web address appears in the text (add https://).\n\n"
             + text, "", max_tokens=1800)
         try:
@@ -499,6 +501,32 @@ def merge_events(ev_a, og_a, ev_b, og_b):
     return ev, list(og.values())
 
 
+_ABBR = re.compile(r"\b(Jan|Feb|Mar|Apr|Aug|Sept?|Oct|Nov|Dec|Mon|Tues?|Wed|Thu(rs)?|Fri|Sat|Sun|Dr|St|Ave|Blvd|Rd|Hwy|Pkwy|Mt|Ft|No|vs|Inc|Jr|Sr|Mrs?|Ms|[A-Z])\.$")
+
+
+def short_desc(text, limit=140):
+    """Keep only the first sentence of a listing, capped at `limit` characters.
+    The public site shares the facts and links back; it doesn't republish the magazine's full write-ups."""
+    text = re.sub(r"\s+", " ", text or "").strip()
+    end = len(text)
+    for m in re.finditer(r"[.!?](?=\s)", text):
+        if not _ABBR.search(text[:m.end()]):
+            end = m.end()
+            break
+    s = text[:end]
+    if len(s) > limit:
+        s = s[:limit].rsplit(" ", 1)[0].rstrip(",;:–-") + "…"
+    return s
+
+
+def trim_descs(events, ongoing, sections):
+    for e in [x for day in events.values() for x in day] + list(ongoing):
+        e["desc"] = short_desc(e.get("desc", ""))
+    for sec in sections:
+        for i in sec.get("items", []):
+            i["desc"] = short_desc(i.get("desc", ""))
+
+
 def write_site_data(year, month, issue_url, articles, events, ongoing, sections=None, overview=""):
     """Write issues/YYYY-MM.json (what index.html reads) and refresh issues/index.json."""
     d = pathlib.Path("issues")
@@ -507,10 +535,12 @@ def write_site_data(year, month, issue_url, articles, events, ongoing, sections=
     f = d / f"{key}.json"
     old = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     events, ongoing = merge_events(events, ongoing, old.get("events", {}), old.get("ongoing", []))
+    sections = old.get("sections") or sections or []
+    trim_descs(events, ongoing, sections)
     f.write_text(json.dumps({  # hand-made parts (subtitle, camps, sections) survive each re-run
         "month": key, "label": f"{dt.date(year, month, 1):%B %Y}", "subtitle": old.get("subtitle", ""),
         "issue_url": issue_url or "", "articles": articles, "events": events, "ongoing": ongoing,
-        "overview": overview or old.get("overview", ""), "camps": old.get("camps", []), "sections": old.get("sections") or sections or [],
+        "overview": overview or old.get("overview", ""), "camps": old.get("camps", []), "sections": sections,
     }, indent=1, ensure_ascii=False), encoding="utf-8")
     idx = d / "index.json"
     months = set(json.loads(idx.read_text())) if idx.exists() else set()
