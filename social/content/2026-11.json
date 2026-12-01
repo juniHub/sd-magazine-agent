@@ -1,0 +1,85 @@
+{
+  "month": "2026-11",
+  "label": "November 2026",
+  "brand": "San Diego Family Monthly Guide",
+  "handle": "junihub.github.io/sd-magazine-agent",
+  "source": "Listings from San Diego Family magazine, November 2026 issue",
+  "slides": [
+    {
+      "kind": "cover",
+      "bg": "#ffcf3f", "ink": "#1a1714", "accent": "#e8452c",
+      "kicker": "Your family guide",
+      "title": "November in San Diego",
+      "big": "30+",
+      "bigLabel": "free family events this month",
+      "sub": "Día de los Muertos, Veterans Day, Fleet Week & the first tree lightings"
+    },
+    {
+      "kind": "list",
+      "bg": "#e8452c", "ink": "#fff6e5", "accent": "#ffcf3f",
+      "kicker": "Free · Nov 1–2",
+      "title": "Día de los Muertos weekend",
+      "items": [
+        {"when": "Nov 1", "what": "Día de los Muertos at SDMA", "where": "Balboa Park · 11 am–4 pm, free museum entry"},
+        {"when": "Nov 1", "what": "Barrio Logan Día de los Muertos", "where": "Logan Ave. · lowriders, food, Catrina contest"},
+        {"when": "Nov 1", "what": "Día de los Muertos Festival", "where": "California Center for the Arts, Escondido · 4–9 pm"},
+        {"when": "Nov 1–2", "what": "Fiesta de Reyes: La Experiencia", "where": "Old Town · altars & marigolds"}
+      ]
+    },
+    {
+      "kind": "list",
+      "bg": "#1d3fbf", "ink": "#ffffff", "accent": "#ffcf3f",
+      "kicker": "Free · Veterans Day week",
+      "title": "Salute & set sail",
+      "items": [
+        {"when": "Nov 7–9", "what": "Red, White & Blue Salute", "where": "SeaWorld San Diego · Veterans Day shows"},
+        {"when": "Nov 11", "what": "Veterans Day Parade", "where": "Along Harbor Dr. · 10–11:30 am"},
+        {"when": "Nov 11", "what": "National Parks fee-free day", "where": "Every NPS site, free entry"},
+        {"when": "to Nov 15", "what": "Fleet Week San Diego", "where": "Ship tours & family fun citywide"}
+      ]
+    },
+    {
+      "kind": "list",
+      "bg": "#0f5a3a", "ink": "#ffffff", "accent": "#ffcf3f",
+      "kicker": "Free · Holiday kickoff",
+      "title": "Light up the season",
+      "items": [
+        {"when": "Nov 20", "what": "Santee Holiday Lighting", "where": "Santee Trolley Square · sledding, tree at 6:15 pm"},
+        {"when": "Nov 28", "what": "Julian Tree Lighting & Market", "where": "Julian Town Square · lighting at 6 pm"},
+        {"when": "Nov 29", "what": "East Village Tree Lighting", "where": "Downtown · Santa, lighting at 6:45 pm"},
+        {"when": "Fri–Sun", "what": "Holiday Light Show & Snowfall", "where": "Village Walk at EastLake"}
+      ]
+    },
+    {
+      "kind": "list",
+      "bg": "#8fd3ff", "ink": "#0b1a33", "accent": "#e8452c",
+      "kicker": "Free · Every week",
+      "title": "Save these for later",
+      "items": [
+        {"when": "Tuesdays", "what": "Residents Free Days", "where": "Balboa Park museums, rotating · SD City & County residents"},
+        {"when": "Sundays", "what": "Spreckels Organ Concerts", "where": "Balboa Park · 2–3 pm"},
+        {"when": "2nd Thu", "what": "Residents Free at Gaslamp Museum", "where": "410 Island Ave. · 10 am–4 pm"},
+        {"when": "1st Fri", "what": "La Jolla & Oceanside Art Walks", "where": "Galleries & pop-up artists"}
+      ]
+    },
+    {
+      "kind": "reads",
+      "bg": "#fff6e5", "ink": "#1a1714", "accent": "#e8452c",
+      "kicker": "Inside the issue",
+      "title": "Worth reading",
+      "items": [
+        {"when": "p. 11", "what": "Irresistible Thanksgiving desserts"},
+        {"when": "p. 16", "what": "Friendsgiving made easy for kids"},
+        {"when": "p. 20", "what": "40 fun family night ideas"},
+        {"when": "p. 22", "what": "Holiday toy picks"}
+      ]
+    },
+    {
+      "kind": "cta",
+      "bg": "#1a1714", "ink": "#ffcf3f", "accent": "#e8452c",
+      "kicker": "Every event, every date",
+      "title": "Get the full November guide",
+      "sub": "Link in bio · Save this and send it to your weekend crew"
+    }
+  ]
+}
