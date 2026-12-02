@@ -60,62 +60,6 @@
   }
  ],
  "events": {
-  "1": [
-   {
-    "name": "Ocean Science Scholars",
-    "free": false,
-    "type": "other",
-    "icon": "📅",
-    "time": "4 pm",
-    "loc": "Birch Aquarium at Scripps",
-    "desc": "Explore the aquarium’s vibrant habitats, participate in hands-on activities and leave with new scientific knowledge.",
-    "url": "https://aquarium.ucsd.edu/learn/school-youth-group-programs/ocean-science-scholars"
-   },
-   {
-    "name": "Mannheim Steamroller Christmas",
-    "free": false,
-    "type": "other",
-    "icon": "🎵",
-    "time": "7:30 pm",
-    "loc": "California Center for the Arts, Escondido",
-    "desc": "Musicians playing instruments against a backdrop of dazzling multimedia effects.",
-    "url": "https://www.artcenter.org"
-   }
-  ],
-  "8": [
-   {
-    "name": "Ocean Science Scholars",
-    "free": false,
-    "type": "other",
-    "icon": "📅",
-    "time": "4 pm",
-    "loc": "Birch Aquarium at Scripps",
-    "desc": "Explore the aquarium’s vibrant habitats, participate in hands-on activities and leave with new scientific knowledge.",
-    "url": "https://aquarium.ucsd.edu/learn/school-youth-group-programs/ocean-science-scholars"
-   },
-   {
-    "name": "Menorah Lighting at One Paseo",
-    "free": true,
-    "type": "free",
-    "icon": "🆓",
-    "time": "7:30 pm",
-    "loc": "One Paseo",
-    "desc": "Features traditional blessings, festive music and a warm community gathering to honor the spirit of Hanukkah.",
-    "url": "https://www.onepaseo.com"
-   }
-  ],
-  "15": [
-   {
-    "name": "Ocean Science Scholars",
-    "free": false,
-    "type": "other",
-    "icon": "📅",
-    "time": "4 pm",
-    "loc": "Birch Aquarium at Scripps",
-    "desc": "Explore the aquarium’s vibrant habitats, participate in hands-on activities and leave with new scientific knowledge.",
-    "url": "https://aquarium.ucsd.edu/learn/school-youth-group-programs/ocean-science-scholars"
-   }
-  ],
   "2": [
    {
     "name": "Coronado Holiday Festival",
@@ -1198,6 +1142,114 @@
     "url": "https://www.artcenter.org"
    }
   ],
+  "8": [
+   {
+    "name": "Residents FREE Days at Balboa Park",
+    "free": true,
+    "type": "free",
+    "icon": "🆓",
+    "time": "",
+    "loc": "Balboa Park",
+    "desc": "Park museums offer free admission Tuesdays on a rotating basis throughout the month to residents of the City and County of San Diego, and…",
+    "url": "https://www.balboapark.org"
+   },
+   {
+    "name": "Ocean Science Scholars",
+    "free": false,
+    "type": "other",
+    "icon": "📅",
+    "time": "4 pm",
+    "loc": "Birch Aquarium at Scripps",
+    "desc": "Explore the aquarium’s vibrant habitats, participate in hands-on activities and leave with new scientific knowledge.",
+    "url": "https://aquarium.ucsd.edu/learn/school-youth-group-programs/ocean-science-scholars"
+   },
+   {
+    "name": "Menorah Lighting at One Paseo",
+    "free": true,
+    "type": "free",
+    "icon": "🆓",
+    "time": "7:30 pm",
+    "loc": "One Paseo",
+    "desc": "Features traditional blessings, festive music and a warm community gathering to honor the spirit of Hanukkah.",
+    "url": "https://www.onepaseo.com"
+   }
+  ],
+  "15": [
+   {
+    "name": "Residents FREE Days at Balboa Park",
+    "free": true,
+    "type": "free",
+    "icon": "🆓",
+    "time": "",
+    "loc": "Balboa Park",
+    "desc": "Park museums offer free admission Tuesdays on a rotating basis throughout the month to residents of the City and County of San Diego, and…",
+    "url": "https://www.balboapark.org"
+   },
+   {
+    "name": "Ocean Science Scholars",
+    "free": false,
+    "type": "other",
+    "icon": "📅",
+    "time": "4 pm",
+    "loc": "Birch Aquarium at Scripps",
+    "desc": "Explore the aquarium’s vibrant habitats, participate in hands-on activities and leave with new scientific knowledge.",
+    "url": "https://aquarium.ucsd.edu/learn/school-youth-group-programs/ocean-science-scholars"
+   }
+  ],
+  "22": [
+   {
+    "name": "Residents FREE Days at Balboa Park",
+    "free": true,
+    "type": "free",
+    "icon": "🆓",
+    "time": "",
+    "loc": "Balboa Park",
+    "desc": "Park museums offer free admission Tuesdays on a rotating basis throughout the month to residents of the City and County of San Diego, and…",
+    "url": "https://www.balboapark.org"
+   },
+   {
+    "name": "City Ballet’s “The Nutcracker.”",
+    "free": false,
+    "type": "other",
+    "icon": "📅",
+    "time": "",
+    "loc": "California Center for the Arts, Escondido",
+    "desc": "Transports viewers from a festive holiday celebration to a dazzling world of snowflakes, sweets and enchantment.",
+    "url": "https://www.cityballet.org"
+   },
+   {
+    "name": "Nutcracker Tea",
+    "free": false,
+    "type": "other",
+    "icon": "☕",
+    "time": "2:30 pm",
+    "loc": "Fairmont Grand Del Mar",
+    "desc": "Immerse yourself in the magic of the season as talented dancers present the timeless holiday ballet “The Nutcracker.” Today & tomorrow…",
+    "url": "https://www.granddelmar.com"
+   }
+  ],
+  "29": [
+   {
+    "name": "Residents FREE Days at Balboa Park",
+    "free": true,
+    "type": "free",
+    "icon": "🆓",
+    "time": "",
+    "loc": "Balboa Park",
+    "desc": "Park museums offer free admission Tuesdays on a rotating basis throughout the month to residents of the City and County of San Diego, and…",
+    "url": "https://www.balboapark.org"
+   },
+   {
+    "name": "“Elf the Musical.”",
+    "free": false,
+    "type": "other",
+    "icon": "📅",
+    "time": "",
+    "loc": "San Diego Civic Theatre",
+    "desc": "The hilarious and heartwarming tale of Buddy, a young orphan child whose life is changed forever when he mistakenly crawls into Santa's…",
+    "url": "https://www.sandiegotheatres.org"
+   }
+  ],
   "9": [
    {
     "name": "“Cirque Musica Holiday Wonderland.”",
@@ -1426,28 +1478,6 @@
     "url": "https://www.trinityttc.org"
    }
   ],
-  "22": [
-   {
-    "name": "City Ballet’s “The Nutcracker.”",
-    "free": false,
-    "type": "other",
-    "icon": "📅",
-    "time": "",
-    "loc": "California Center for the Arts, Escondido",
-    "desc": "Transports viewers from a festive holiday celebration to a dazzling world of snowflakes, sweets and enchantment.",
-    "url": "https://www.cityballet.org"
-   },
-   {
-    "name": "Nutcracker Tea",
-    "free": false,
-    "type": "other",
-    "icon": "☕",
-    "time": "2:30 pm",
-    "loc": "Fairmont Grand Del Mar",
-    "desc": "Immerse yourself in the magic of the season as talented dancers present the timeless holiday ballet “The Nutcracker.” Today & tomorrow…",
-    "url": "https://www.granddelmar.com"
-   }
-  ],
   "23": [
    {
     "name": "City Ballet’s “The Nutcracker.”",
@@ -1546,18 +1576,6 @@
     "url": "https://www.holidaybowl.com"
    }
   ],
-  "29": [
-   {
-    "name": "“Elf the Musical.”",
-    "free": false,
-    "type": "other",
-    "icon": "📅",
-    "time": "",
-    "loc": "San Diego Civic Theatre",
-    "desc": "The hilarious and heartwarming tale of Buddy, a young orphan child whose life is changed forever when he mistakenly crawls into Santa's…",
-    "url": "https://www.sandiegotheatres.org"
-   }
-  ],
   "30": [
    {
     "name": "“Elf the Musical.”",
@@ -1611,26 +1629,31 @@
     "desc": "Floating obstacle course, balloon drops, face painters and more.",
     "url": "https://www.plungesandiego.com"
    }
+  ],
+  "1": [
+   {
+    "name": "Ocean Science Scholars",
+    "free": false,
+    "type": "other",
+    "icon": "📅",
+    "time": "4 pm",
+    "loc": "Birch Aquarium at Scripps",
+    "desc": "Explore the aquarium’s vibrant habitats, participate in hands-on activities and leave with new scientific knowledge.",
+    "url": "https://aquarium.ucsd.edu/learn/school-youth-group-programs/ocean-science-scholars"
+   },
+   {
+    "name": "Mannheim Steamroller Christmas",
+    "free": false,
+    "type": "other",
+    "icon": "🎵",
+    "time": "7:30 pm",
+    "loc": "California Center for the Arts, Escondido",
+    "desc": "Musicians playing instruments against a backdrop of dazzling multimedia effects.",
+    "url": "https://www.artcenter.org"
+   }
   ]
  },
  "ongoing": [
-  {
-   "name": "Residents FREE Days at Balboa Park",
-   "free": true,
-   "type": "free",
-   "icon": "🆓",
-   "time": "",
-   "loc": "Balboa Park",
-   "desc": "Park museums offer free admission Tuesdays on a rotating basis throughout the month to residents of the City and County of San Diego, and…",
-   "url": "https://www.balboapark.org",
-   "days": [
-    1,
-    8,
-    15,
-    22,
-    29
-   ]
-  },
   {
    "name": "Ringers at Seaport Village",
    "free": false,
@@ -2704,31 +2727,6 @@
    ]
   },
   {
-   "name": "Christmas at the Barn Pop-up",
-   "free": false,
-   "type": "other",
-   "icon": "📅",
-   "time": "",
-   "loc": "Ramona, CA",
-   "desc": "Christmas market, themed Christmas trees (Candy Land, All White Winter, Christmas at The Lodge and Chrismukkah), photo ops and more.",
-   "url": "https://www.thebarnredefined.com",
-   "days": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ]
-  },
-  {
    "name": "Holiday Gondola Cruises",
    "free": false,
    "type": "other",
@@ -2789,6 +2787,31 @@
     20,
     23,
     24
+   ]
+  },
+  {
+   "name": "Christmas at the Barn Pop-up",
+   "free": false,
+   "type": "other",
+   "icon": "📅",
+   "time": "",
+   "loc": "Ramona, CA",
+   "desc": "Christmas market, themed Christmas trees (Candy Land, All White Winter, Christmas at The Lodge and Chrismukkah), photo ops and more.",
+   "url": "https://www.thebarnredefined.com",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   },
   {
@@ -3465,6 +3488,23 @@
     22,
     23,
     24
+   ]
+  },
+  {
+   "name": "Residents FREE Days at Balboa Park",
+   "free": true,
+   "type": "free",
+   "icon": "🆓",
+   "time": "",
+   "loc": "Balboa Park",
+   "desc": "Park museums offer free admission Tuesdays on a rotating basis throughout the month to residents of the City and County of San Diego, and…",
+   "url": "https://www.balboapark.org",
+   "days": [
+    1,
+    8,
+    15,
+    22,
+    29
    ]
   }
  ],
