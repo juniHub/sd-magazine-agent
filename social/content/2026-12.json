@@ -1,0 +1,205 @@
+{
+ "month": "2026-12",
+ "label": "December 2026",
+ "brand": "Unofficial San Diego Family Guide",
+ "handle": "junihub.github.io/sd-magazine-agent",
+ "source": "Listings from San Diego Family magazine, December 2026 issue",
+ "slides": [
+  {
+   "kind": "cover",
+   "bg": "#ffcf3f",
+   "ink": "#1a1714",
+   "accent": "#e8452c",
+   "kicker": "Your family guide",
+   "title": "December in San Diego",
+   "big": "50+",
+   "bigLabel": "free family events this month",
+   "sub": "Parades, boat lights, real snow, Hanukkah & Santa all month"
+  },
+  {
+   "kind": "list",
+   "bg": "#e8452c",
+   "ink": "#fff6e5",
+   "accent": "#ffcf3f",
+   "kicker": "Free · Parade weekend",
+   "title": "Grab a curb spot",
+   "items": [
+    {
+     "when": "Dec 4",
+     "what": "Coronado Holiday Parade",
+     "where": "Coronado · parade & tree lighting"
+    },
+    {
+     "when": "Dec 5",
+     "what": "Chula Vista Starlight Parade",
+     "where": "Third Avenue · floats & performances"
+    },
+    {
+     "when": "Dec 5",
+     "what": "Ocean Beach Holiday Parade",
+     "where": "Ocean Beach · 5 pm"
+    },
+    {
+     "when": "Dec 6",
+     "what": "La Jolla Christmas Parade",
+     "where": "Girard Ave. at 1 pm, festival 1–5 pm"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "bg": "#1d3fbf",
+   "ink": "#ffffff",
+   "accent": "#ffcf3f",
+   "kicker": "Free · Lights on the water",
+   "title": "Light up the bay",
+   "items": [
+    {
+     "when": "Dec 4–5",
+     "what": "December Nights",
+     "where": "Balboa Park · lights, music & food"
+    },
+    {
+     "when": "Dec 12",
+     "what": "Mission Bay Boat Parade of Lights",
+     "where": "Mission Bay · 5:30 pm"
+    },
+    {
+     "when": "Dec 13 & 20",
+     "what": "San Diego Bay Parade of Lights",
+     "where": "Downtown bayfront · 5:30 pm"
+    },
+    {
+     "when": "Dec 28",
+     "what": "Holiday Bowl Parade",
+     "where": "Downtown · bands, floats & balloons"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "bg": "#8fd3ff",
+   "ink": "#0b1a33",
+   "accent": "#e8452c",
+   "kicker": "Free · Real snow",
+   "title": "Snow day, no road trip",
+   "items": [
+    {
+     "when": "Dec 5",
+     "what": "Winter Carnival",
+     "where": "Park de la Cruz Rec Center · snow play, 11:30 am–2 pm"
+    },
+    {
+     "when": "Dec 5–6",
+     "what": "Winter Wonderland Festival",
+     "where": "California Center for the Arts, Escondido"
+    },
+    {
+     "when": "Dec 6",
+     "what": "Fletcher Cove Tree Lighting",
+     "where": "Solana Beach · snow hill & Santa"
+    },
+    {
+     "when": "Dec 12",
+     "what": "Barrio Logan Snow Day y Mercado",
+     "where": "Barrio Logan · real snow & Santa"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "bg": "#f2f6ff",
+   "ink": "#14245e",
+   "accent": "#1d3fbf",
+   "kicker": "Free · Hanukkah",
+   "title": "Hanukkah happenings",
+   "items": [
+    {
+     "when": "Dec 8",
+     "what": "Menorah Lighting at One Paseo",
+     "where": "Carmel Valley · blessings & music"
+    },
+    {
+     "when": "Dec 9",
+     "what": "Chanukah Celebration",
+     "where": "The Forum Carlsbad · latkes & doughnuts"
+    },
+    {
+     "when": "Dec 9",
+     "what": "Hanukkah Under the Stars",
+     "where": "Menorah lighting & crafts"
+    },
+    {
+     "when": "Ongoing",
+     "what": "Holiday Decorations at the Inn",
+     "where": "Rancho Bernardo · menorah & gingerbread house"
+    }
+   ]
+  },
+  {
+   "kind": "list",
+   "bg": "#0f5a3a",
+   "ink": "#ffffff",
+   "accent": "#ffcf3f",
+   "kicker": "Free · All month",
+   "title": "Anytime holiday magic",
+   "items": [
+    {
+     "when": "Ongoing",
+     "what": "Christmas Light Show Spectacular",
+     "where": "Oceanside · walk or drive-thru, 30,000+ lights"
+    },
+    {
+     "when": "Fri–Sun",
+     "what": "Holiday Light Show & Snowfall",
+     "where": "Village Walk at EastLake"
+    },
+    {
+     "when": "Ongoing",
+     "what": "Visits with Santa",
+     "where": "Del Mar Highlands Town Center"
+    },
+    {
+     "when": "Sundays",
+     "what": "Spreckels Organ Concerts",
+     "where": "Balboa Park · 2–3 pm"
+    }
+   ]
+  },
+  {
+   "kind": "reads",
+   "bg": "#fff6e5",
+   "ink": "#1a1714",
+   "accent": "#e8452c",
+   "kicker": "Inside the issue",
+   "title": "Worth reading",
+   "items": [
+    {
+     "when": "p. 14",
+     "what": "The season's best family festivities"
+    },
+    {
+     "when": "p. 18",
+     "what": "Map of the best Christmas lights"
+    },
+    {
+     "when": "p. 22",
+     "what": "Holiday expectations vs. reality"
+    },
+    {
+     "when": "p. 24",
+     "what": "Holiday toy gift ideas"
+    }
+   ]
+  },
+  {
+   "kind": "cta",
+   "bg": "#1a1714",
+   "ink": "#ffcf3f",
+   "accent": "#e8452c",
+   "kicker": "Every event, every date",
+   "title": "Get the full December guide",
+   "sub": "Link in bio · Save this and send it to your holiday crew"
+  }
+ ]
+}
