@@ -197,9 +197,17 @@
    "bg": "#1a1714",
    "ink": "#ffcf3f",
    "accent": "#e8452c",
-   "kicker": "Every event, every date",
-   "title": "Get the full December guide",
-   "sub": "Link in bio · Save this and send it to your holiday crew"
+   "kicker": "From our shop · Dot2Note",
+   "title": "Kids Learning Mega Bundle",
+   "big": "119 printable pages + 3 bonus tools",
+   "bullets": [
+    "Counting & matching worksheets",
+    "50 coloring pages",
+    "Reward charts & classroom posters",
+    "Picture books & bedtime story cards"
+   ],
+   "url": "Shop Dot2Note on Etsy",
+   "sub": "Instant download for home & classroom"
   }
  ]
 }
