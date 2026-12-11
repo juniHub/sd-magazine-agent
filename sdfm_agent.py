@@ -89,6 +89,9 @@ def get_articles(issue_url):
         m = re.match(r"Page\s*(\d+)\s*:\s*(.*)", head)
         page = m.group(1) if m else ""
         title = (m.group(2) if m else head).strip(" \u2013-:")
+        if not blurb and " \u2013 " in title:
+            # Newer issue pages put "Title – blurb" on one line with no bold title
+            title, blurb = (x.strip(" \u2013-:") for x in title.split(" \u2013 ", 1))
         a = li.find("a", href=True)
         if a:
             url, kind = urljoin(BASE, a["href"]), "direct"
@@ -106,13 +109,18 @@ def summarize(prompt, fallback, max_tokens=None):
         try:
             r = requests.post(
                 GH_MODELS_URL,
-                headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
+                         "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
                 json={"model": GH_MODEL, "messages": [{"role": "user", "content": prompt}],
                       **({"max_tokens": max_tokens} if max_tokens else {})},
                 timeout=120,
             )
             r.raise_for_status()
-            return r.json()["choices"][0]["message"]["content"].strip()
+            try:
+                return r.json()["choices"][0]["message"]["content"].strip()
+            except ValueError:
+                raise RuntimeError(f"HTTP {r.status_code}, {r.headers.get('content-type', '?')}, "
+                                   f"body starts: {r.text[:200]!r}") from None
         except Exception as e:
             print(f"GitHub Models failed ({e}); trying Ollama...", file=sys.stderr)
     try:
@@ -230,9 +238,10 @@ def extract_events(year, month):
 def free_markdown(events, ongoing, year, month):
     mon = f"{dt.date(year, month, 1):%b}"
     link = lambda e: f"[{e['name']}]({e['url']})"
-    lines = [f"- {link(e)} (ongoing) - {e['loc']}" for e in ongoing if e["free"]]
+    where = lambda e: f" - {e['loc']}" if e.get("loc") else ""
+    lines = [f"- {link(e)} (ongoing){where(e)}" for e in ongoing if e["free"]]
     for d in sorted(events, key=int):
-        lines += [f"- {mon} {d}: {link(e)} - {e['loc']}" for e in events[d] if e["free"]]
+        lines += [f"- {mon} {d}: {link(e)}{where(e)}" for e in events[d] if e["free"]]
     return "\n".join(lines) or "_No free events detected._"
 
 
@@ -344,11 +353,17 @@ def weekdays_in(text):
     return out
 
 
+def month_re(month):
+    """Regex for a month name as the magazine writes it: 'Oct.', 'October', and 'Sept.' as well as 'Sep.'."""
+    name = dt.date(2000, month, 1).strftime("%B")
+    abbr = name[:3] + ("t?" if month == 9 else "")
+    return rf"(?:{abbr}\.|{name})"
+
+
 def explicit_days(text, month):
     """Day numbers written like 'Oct. 17 & 31', 'October 23-24' or 'Oct. 3, 9, 10' (ignores times like '10-11:30 am')."""
-    name = dt.date(2000, month, 1).strftime("%B")
     days = set()
-    for m in re.finditer(rf"\b(?:{name[:3]}\.|{name})\s+(?=\d)", text):
+    for m in re.finditer(rf"\b{month_re(month)}\s+(?=\d)", text):
         if re.search(r"(?:through|until|thru)\s+$", text[:m.start()], re.I):
             continue  # an end date, not an event date
         pos = m.end()
@@ -386,7 +401,7 @@ def expand_days(text, start, year, month):
         closed = {(a + i) % 7 for i in range(((b - a) % 7) + 1)}
         text = text.replace(cm.group(0), " ")
     wds = weekdays_in(text)
-    thr = re.search(rf"through\s+(?:{dt.date(2000, month, 1):%b}\.|{dt.date(2000, month, 1):%B})\s+(\d{{1,2}})", text, re.I)
+    thr = re.search(rf"through\s+{month_re(month)}\s+(\d{{1,2}})", text, re.I)
     ongoing = thr or re.search(r"through\s+(?:[A-Z][a-z]{2,8}\.?)\s+\d", text) or re.search(r"\b(open daily|daily)\b", text, re.I) or wds
     if ongoing:
         end = min(int(thr.group(1)), last) if thr else last
